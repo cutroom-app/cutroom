@@ -1,0 +1,21 @@
+:root { --bg: #111110; --panel: #1b1b19; --line: #2c2b28; --text: #ecebe6; --text2: #b5b2aa; --red: #e5484d; --max: 980px; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Inter", "Segoe UI", system-ui, sans-serif; }
+a { color: var(--text); text-decoration-color: var(--red); text-underline-offset: 3px; }
+header, main, footer { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; gap: 14px; padding-top: 28px; padding-bottom: 12px; flex-wrap: wrap; }
+header img { width: 44px; height: 44px; border-radius: 10px; }
+header .name { font-weight: 800; letter-spacing: .06em; font-size: 20px; }
+header nav { margin-left: auto; display: flex; gap: 18px; flex-wrap: wrap; }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 36px 0 12px; }
+h2 { font-size: 24px; margin: 44px 0 10px; }
+h3 { font-size: 18px; margin: 24px 0 6px; }
+p, li { color: var(--text2); }
+.lead { font-size: 19px; color: var(--text); max-width: 720px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.card h3 { margin-top: 0; }
+.shot { width: 100%; border-radius: 12px; border: 1px solid var(--line); display: block; }
+.note { border-left: 3px solid var(--red); padding: 6px 14px; background: var(--panel); border-radius: 0 8px 8px 0; }
+footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 18px; padding-bottom: 40px; display: flex; gap: 18px; flex-wrap: wrap; color: var(--text2); }
+.legal h2 { font-size: 20px; }

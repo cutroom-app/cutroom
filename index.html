@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cutroom: clip streams into shorts</title>
+<meta name="description" content="Cutroom is a Windows app for stream clippers: it finds the moments in a Twitch or Kick stream, edits them into vertical shorts with captions and the streamer's credit, and lets you review and post them to your own TikTok and YouTube accounts.">
+<link rel="icon" href="img/cutroom_icon_512.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="img/cutroom_icon_512.png" alt="Cutroom icon">
+  <span class="name">CUTROOM</span>
+  <nav><a href="#how">How it works</a><a href="#posting">Posting</a><a href="#get">Get Cutroom</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <h1>Turn live streams into short clips, and post them yourself.</h1>
+  <p class="lead">Cutroom is a Windows desktop app for stream clippers. It finds the moments in a Twitch or Kick stream (live or past), edits each one into a vertical short with captions, a title and the streamer's credit, and puts it in front of you to review. You decide what gets posted, where, and who can see it.</p>
+
+  <img class="shot" src="img/review.png" alt="Cutroom's Clips screen: a clip playing, why it was picked, and Approve / Reject">
+
+  <h2 id="how">How it works</h2>
+  <div class="grid">
+    <div class="card"><h3>1. Follow streamers or a game</h3><p>Add a streamer's public Twitch or Kick channel, or a topic such as a game. Cutroom sees who is live and lists their past streams.</p></div>
+    <div class="card"><h3>2. Clips are found and edited</h3><p>Cutroom reads the stream's public chat, sound and transcript to find the moments viewers reacted to, and edits each one into a 9:16 short with captions, a title box and the streamer's channel link as credit.</p></div>
+    <div class="card"><h3>3. You review every clip</h3><p>Each clip shows why it was picked. Approve it, reject it, or ask for a change in plain words (shorter, another title, bigger captions). Nothing is posted without your approval.</p></div>
+    <div class="card"><h3>4. Post to your own accounts</h3><p>Connect your own TikTok and YouTube accounts. For each clip you choose the account, the caption, who can see it and the interaction settings, then post it.</p></div>
+  </div>
+
+  <img class="shot" style="margin-top:24px" src="img/58_live_now.png" alt="Cutroom's Live now screen: streamers live now and the clips made from their streams">
+
+  <h2 id="posting">Posting to TikTok</h2>
+  <p>Cutroom uses TikTok's official Login Kit and Content Posting API. When you post a clip to TikTok, Cutroom shows TikTok's required post screen for that clip:</p>
+  <ul>
+    <li>the TikTok account it goes to (its name, as TikTok reports it);</li>
+    <li>a preview of the video and its caption, which you can edit;</li>
+    <li>who can see it, chosen by you from the options TikTok gives for your account (nothing is pre-selected);</li>
+    <li>Comment, Duet and Stitch, off until you turn them on (and unavailable when your account doesn't allow them);</li>
+    <li>a disclosure switch for promotional or paid-partnership content, off by default;</li>
+    <li>TikTok's Music Usage Confirmation (and Branded Content Policy when it applies), shown before you post.</li>
+  </ul>
+  <p>The video is sent to TikTok only when you press Post for that clip. You can also send a clip to your TikTok inbox as a draft and finish it in the TikTok app. Cutroom shows each post's status and, for public posts, its view, like, comment and share counts.</p>
+  <img class="shot" src="img/62_tiktok_queue.png" alt="Cutroom: Post to TikTok, with the account, privacy chosen by you, interactions and the Music Usage Confirmation">
+
+  <h2>What Cutroom does not do</h2>
+  <ul>
+    <li>It never posts without your action on the post screen, and never posts to accounts you didn't connect.</li>
+    <li>It doesn't log in to Twitch, Kick or any site as you to read streams: it only reads what is public.</li>
+    <li>It doesn't send your data to a Cutroom server: there isn't one. Your clips, settings and sign-ins stay on your PC.
+        It only asks our download page whether a new version is out.</li>
+  </ul>
+
+  <h2 id="get">Get Cutroom</h2>
+  <p class="note">Cutroom runs on Windows 10 and 11 with an NVIDIA graphics card. To get it, write to <a href="mailto:cutroom.tool@gmail.com">cutroom.tool@gmail.com</a>.</p>
+</main>
+<footer>
+  <span>© 2026 Cutroom</span>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="mailto:cutroom.tool@gmail.com">Contact</a>
+</footer>
+</body>
+</html>
